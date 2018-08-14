@@ -22,10 +22,12 @@ Then go after the `onPrepare(){}` bracket and add:
 
 ```javascript
 ,  onComplete() {
+    // first argument is source file, second argument is destination file
     fs.copyFileSync("e2e/your-custom-style.css", path.join(e2eOutputDir,"assets","your-custom-style.css"));
+    fs.copyFileSync("e2e/your-super-logo.png", path.join(e2eOutputDir,"assets","your-super-logo.png"));
   }
 ```
-The onComplete method will be called from protractor after all test have finished.
+The onComplete method will be called from protractor after all test have finished. 
 Note: The css file is not included yet in the report. I you want to do that look at ...
 
 
