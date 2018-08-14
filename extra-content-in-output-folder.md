@@ -6,6 +6,25 @@ Edit your protractor.conf and put some extra "requires" on top
 ```javascript
 const fs = require("fs");
 const path = require("path");
+const e2eOutputDir = "dist/e2e/screenshots"; //use you actual output dir you have configuration for the HtmlReporter
 
 ```
+Edit the config of your HtmlReporter should than like this:
+```javascript
+new HtmlReporter({
+      baseDirectory: e2eOutputDir
+    });
+```
+
+Then go after the `onPrepare(){}` bracket and add:
+
+```javascript
+,  onComplete() {
+    fs.copyFileSync("e2e/your-custom-style.css", path.join(e2eOutputDir,"assets","your-custom-style.css"));
+  }
+```
+The onComplete method will be called from protractor after all test have finished.
+Note: The css file is not included yet in the report. I you want to do that look at ...
+
+
 
