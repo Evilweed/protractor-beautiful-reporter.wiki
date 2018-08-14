@@ -6,7 +6,9 @@ Edit your protractor.conf and put some extra "requires" on top
 ```javascript
 const fs = require("fs");
 const path = require("path");
-const e2eOutputDir = "dist/e2e/screenshots"; //use you actual output dir you have configuration for the HtmlReporter
+
+//use you actual output dir you have configuration for the HtmlReporter
+const e2eOutputDir = "dist/e2e/screenshots"; 
 
 ```
 Edit the config of your HtmlReporter should than like this:
