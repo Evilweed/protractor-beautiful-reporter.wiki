@@ -28,6 +28,7 @@ Then go after the `onPrepare(){}` bracket and add:
   }
 ```
 The onComplete method will be called from protractor after all test have finished. 
+
 Note: The css file is not included yet in the report. I you want to do that look at ...
 
 
