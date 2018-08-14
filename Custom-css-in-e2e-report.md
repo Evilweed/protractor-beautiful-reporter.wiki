@@ -14,3 +14,4 @@ When you import the "bootstrap.css" at the top of your custom css file both your
 
 Note: Still you would see no results in the actual report because you have to copy your custom css file to the e2e output directory. Look at [Extra-content-in-output-folder][Arbitrary case-insensitive reference text]how to do that.
 
+[Extra content in output folder](Extra-content-in-output-folder)
