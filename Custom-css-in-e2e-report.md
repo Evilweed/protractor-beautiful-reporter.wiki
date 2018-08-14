@@ -5,6 +5,7 @@ To reinclude bootstrap.css your css file could look like this:
 ```css
 @import url("bootstrap.css");
 
+/* here goes your custom css*/
 h2 {
   font-family: "Consolas";
 }
