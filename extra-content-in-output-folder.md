@@ -4,4 +4,5 @@ The are valid reasons for putting extra files into the output folder (the folder
 Edit your protractor.conf and put some extra "requires" on top
 
 `const fs = require("fs");
+
 const path = require("path");`
