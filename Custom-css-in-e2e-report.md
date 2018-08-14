@@ -12,5 +12,5 @@ h2 {
 ```
 When you import the "bootstrap.css" at the top of your custom css file both your custom css file and the needed bootstrap.css is included.
 
-Note: Still you would see no results in the actual report because you have to copy your custom css file to the e2e output directory. Look at xxx how to do that.
+Note: Still you would see no results in the actual report because you have to copy your custom css file to the e2e output directory. Look at [Extra-content-in-output-folder][Arbitrary case-insensitive reference text]how to do that.
 
