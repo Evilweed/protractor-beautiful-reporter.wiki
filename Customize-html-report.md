@@ -1,4 +1,4 @@
-If you you need to customize the final html report your are free to do so. The report is just a html file you only have to careful to not remove some AngularJS specific tags. But it would please do not touch the link to our github page...at least give us some credit.
+If you need to customize the final HTML report you are free to do so. The report is just an HTML file you only have to careful to not remove some AngularJS specific tags. But it would please do not touch the link to our GitHub page...at least give us some credit.
 
 Well ok...so you do not want to modify the report.html manually after each e2e test run?
 
