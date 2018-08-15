@@ -12,7 +12,6 @@ Please explore and learn for yourself...you can pretty customize everything with
 // Protractor configuration file, see link for more information
 // https://github.com/angular/protractor/blob/master/lib/config.ts
 
-const {SpecReporter} = require("jasmine-spec-reporter");
 const HtmlReporter = require("protractor-beautiful-reporter");
 const fs = require("fs");
 const path = require("path");
