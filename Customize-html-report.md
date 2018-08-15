@@ -49,7 +49,6 @@ exports.config = {
     );
   },
   onComplete() {
-    //
     const src = fs.readFileSync(path.join(e2eOutputDir, "report.html")).toString();
     //now using cheerio to modify the document with jQuery commands
     const $ = cheerio.load(src);
