@@ -79,3 +79,6 @@ exports.config = {
 
 ```
 
+The outcome of this example could look like this:
+[[/images/reportcustonizeexample.png]]
+
