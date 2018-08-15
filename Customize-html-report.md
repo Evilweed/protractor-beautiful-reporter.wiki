@@ -1,9 +1,9 @@
 If you you need to customize the final html report your are free to do so. The report is just a html file you only have to careful to not remove some AngularJS specific tags. But it would please do not touch the link to our github page...at least give us some credit.
 
-Well ok...so you do not want to modify the report.html manually after eache e2e test run?
+Well ok...so you do not want to modify the report.html manually after each e2e test run?
 
-Heres a recipe with just some available tools.
-As we explain alread in [howto cusotmize] css you can launch your own code after the protractor test if you add code to the `onComplete()` of protractor.conf
+Here is a recipe with just some already available tools.
+As we explained in [Extra content in output folder](Extra-content-in-output-folder) you can launch your own code after the protractor test, if you add `onComplete(){}` code to the protractor.conf
 
 In the following protractor.conf example we use cheerio to modify the document with jQuery like "commands".
 Please explore and learn for yourself...you can pretty customize everything with this technique...as long as you don´t destroy the page (i.e. fiddle with AngularJs tags).
