@@ -35,7 +35,8 @@ Step 1 include this code snippet in your protractor.conf and adapt it to your ne
           return metaData;
         }
       }).getJasmine2Reporter()
-    );`
+    );
+`
 
 You have to change # in the tagRgx if you want to use another tag prefix (see karma-jasmine-spec-tags for inspiration)
 
