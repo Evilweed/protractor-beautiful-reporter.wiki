@@ -8,7 +8,8 @@ And if you want to process them in the following report of protractor-beautiful-
 I will describe step 1) here and give a hint how to achieve step 2)
 
 Step 1 include this code snippet in your protractor.conf and adapt it to your needs:
-`jasmine.getEnv().addReporter(
+```
+jasmine.getEnv().addReporter(
       new HtmlReporter({
         baseDirectory: e2eOutputDir
         , preserveDirectory: false
@@ -36,7 +37,7 @@ Step 1 include this code snippet in your protractor.conf and adapt it to your ne
         }
       }).getJasmine2Reporter()
     );
-`
+```
 
 You have to change # in the tagRgx if you want to use another tag prefix (see karma-jasmine-spec-tags for inspiration)
 
