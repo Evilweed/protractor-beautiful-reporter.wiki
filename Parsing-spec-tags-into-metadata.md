@@ -39,5 +39,5 @@ Step 1 include this code snippet in your protractor.conf and adapt it to your ne
 
 You have to change # in the tagRgx if you want to use another tag prefix (see karma-jasmine-spec-tags for inspiration)
 
-This codesnippet achieves that your combined.json and all single result .json files in your e2e output folder will contain an extra property tags:[] which contains all tags from you describes and its.
+The above codesnippet achieves that your combined.json and all single result .json files in your e2e output folder will contain an extra property tags:[] which contains all tags from you describes and its.
 e.g. a single json result file (I) it might look like this
