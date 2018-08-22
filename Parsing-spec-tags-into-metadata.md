@@ -1,4 +1,4 @@
-If you tag your describes or its texts in the style of https://www.npmjs.com/package/karma-jasmine-spec-tags
+If you decorate your describes or its texts in the style of https://www.npmjs.com/package/karma-jasmine-spec-tags
 e.g. `it('file upload timemout check #slow', function() { expect(0).toEqual(1); });`
 _"#slow" is tag in this example _
 And if you want to process them in the following report of protractor-beautiful-reporter, you need to implement two steps:
@@ -8,7 +8,7 @@ And if you want to process them in the following report of protractor-beautiful-
 I will describe step 1) here and give a hint how to achieve step 2)
 
 Step 1 include this code snippet in your protractor.conf and adapt it to your needs:
-```
+```javascript
 jasmine.getEnv().addReporter(
       new HtmlReporter({
         baseDirectory: e2eOutputDir
