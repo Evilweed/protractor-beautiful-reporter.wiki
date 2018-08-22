@@ -69,5 +69,5 @@ e.g. a single JSON result file (I) it might look like this:
 
 ```
 For Step 2:
-- You might have noticed that the results of all e2e tests in a file called "combined.json"
-- Your can write an extra page with e.g. angularjs as an additional to normal html report which uses these tags for a pivot view
+- You might have noticed that the results of all e2e tests are stoed in a file called "combined.json"
+- Your can write an extra page with e.g. angularjs as an additional to normal html report which uses this data and these tags to present a custom pivot table view 
