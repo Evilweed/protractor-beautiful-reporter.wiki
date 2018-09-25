@@ -11,7 +11,7 @@ const path = require("path");
 const e2eOutputDir = "dist/e2e/screenshots"; 
 
 ```
-Edit the config of your HtmlReporter should than like this:
+Edit the config of your HtmlReporter so it looks like this:
 ```javascript
 new HtmlReporter({
       baseDirectory: e2eOutputDir
@@ -29,7 +29,7 @@ Then go after the `onPrepare(){}` bracket and add:
 ```
 The onComplete method will be called from protractor after all test have finished. 
 
-Note: The css file is not included yet in the report. I you want to do that look at ...
+Note: The CSS file is not included yet in the report. If you want to do that look at [Custom-css-in-e2e-report](https://github.com/Evilweed/protractor-beautiful-reporter/wiki/Custom-css-in-e2e-report)
 
 
 
