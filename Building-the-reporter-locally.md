@@ -1,4 +1,5 @@
-If you want to modify the reporter you can clone the whole reporter repository locally and than inspect the following folders:
+If you want to modify the reporter you can clone the whole reporter repository locally and than inspect the following...
+## folders
 
 ### app
 Contains the code the is run during the report generation (during your e2e tests)
