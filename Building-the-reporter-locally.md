@@ -23,6 +23,6 @@ But if you really want to test your changes during a `real` situation you have t
 ### This has to be done each time you want to use your modified reporter
 1. Modify the code in app folder
 2. Invoke `rpm run app:compile`
-3. Run you e2e tests with protractor and look at the results 
+3. Run you e2e tests with protractor and look at the results
 4. Go to step 1 if you need to make more changes
 
