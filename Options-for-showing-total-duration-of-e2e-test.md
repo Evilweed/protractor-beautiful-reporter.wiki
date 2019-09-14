@@ -4,6 +4,6 @@ clientDefaults:{
    totalDurationFormat: "format"
 }
 ```
-"where" can have these values: header, belowHeader, footer
+"where" can have these values: `"header", "belowHeader", "footer"`
 
-"format" can have these values: "h", "m", "s", "hm", "h:m", "hms", "h:m:s" and "ms"
+"format" can have these values: `"h", "m", "s", "hm", "h:m", "hms", "h:m:s" and "ms"`
